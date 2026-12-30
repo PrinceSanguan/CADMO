@@ -5,15 +5,16 @@
 <p align="center">
   <a href="https://github.com/PrinceSanguan/CADMO/releases/latest"><img src="https://img.shields.io/badge/Download-Windows-0E7F47?style=for-the-badge" alt="Download for Windows"></a>
   <a href="https://github.com/PrinceSanguan/CADMO/releases/latest"><img src="https://img.shields.io/badge/Download-Mac_(M1_or_newer)-14181F?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac with Apple Silicon"></a>
+  <a href="https://github.com/PrinceSanguan/CADMO/releases/tag/v1.0.0-android"><img src="https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
   <img src="https://img.shields.io/badge/Free_trial-24_hours-35D07F?style=for-the-badge&labelColor=0A2A1C" alt="24-hour free trial">
-  <img src="https://img.shields.io/badge/Price-%E2%82%B1999_once-F5B400?style=for-the-badge&labelColor=0A2A1C" alt="₱999, paid once">
+  <img src="https://img.shields.io/badge/Price-%E2%82%B1999_PC_%C2%B7_%E2%82%B1499_Android-F5B400?style=for-the-badge&labelColor=0A2A1C" alt="Paid once: ₱999 for a computer, ₱499 for an Android device">
 </p>
 
 <h3 align="center">Have a house in mind? Draw it yourself.</h3>
 
 <p align="center">
-  Walls, rooms, doors, dimensions and layers, in a real CAD app on your own computer.<br>
-  Try it free for 24 hours. Keep it for good for ₱999. No subscription.
+  Walls, rooms, doors, dimensions and layers, in a real CAD app on your computer, phone or tablet.<br>
+  Try it free for 24 hours. Keep it for good: ₱999 on a computer, ₱499 on Android. No subscription.
 </p>
 
 <p align="center">
@@ -30,19 +31,21 @@
 
 ## Download
 
-| Your computer | Get it here |
+| Your device | Get it here |
 |---|---|
 | 🪟 **Windows 10 or 11, 64-bit** | [**CADmo 1.0.0**](https://github.com/PrinceSanguan/CADMO/releases/latest): click `CADmo-Setup-1.0.0-x64.exe` under **Assets** |
 | 🍎 **Mac with Apple Silicon** (M1 or newer), macOS 11 or newer | [**CADmo 1.0.0**](https://github.com/PrinceSanguan/CADMO/releases/latest): click `cadmo-1.0.0-macos-aarch64.dmg` under **Assets** |
+| 🤖 **Android 9 or newer**, phone or tablet (64-bit ARM) | [**CADmo 1.0.0 for Android**](https://github.com/PrinceSanguan/CADMO/releases/tag/v1.0.0-android): tap `cadmo-1.0.0.apk` under **Assets** |
 
-It does not run on an **Intel Mac**. Not sure which one you have? Click the Apple logo at the top left, then **About This Mac**: the chip should say Apple M1 or newer.
+CADmo does not run on an **Intel Mac**. Not sure which one you have? Click the Apple logo at the top left, then **About This Mac**: the chip should say Apple M1 or newer.
 
-> **Tagalog:** Sa Windows, i-click ang `.exe`, buksan, at kapag lumabas ang *"Windows protected your PC"*, i-click ang **More info → Run anyway**. Sa Mac, buksan ang `.dmg` at i-drag ang CADmo sa **Applications**. Dito lang mag-download, o sa link mula sa [Facebook page namin](https://www.facebook.com/studentwebsolutions/). Huwag mag-install ng CADmo na ipinasa lang sa group chat.
+> **Tagalog:** Sa Windows, i-click ang `.exe`, buksan, at kapag lumabas ang *"Windows protected your PC"*, i-click ang **More info → Run anyway**. Sa Mac, buksan ang `.dmg` at i-drag ang CADmo sa **Applications**. Sa Android, buksan ang `.apk` at payagan ang pag-install. Dito lang mag-download, o sa link mula sa [Facebook page namin](https://www.facebook.com/studentwebsolutions/). Huwag mag-install ng CADmo na ipinasa lang sa group chat.
 
 ## Why CADmo
 
-- **Pay once.** ₱999 for one computer, for good, with every future update. No monthly or yearly bill.
+- **Pay once.** ₱999 for one computer or ₱499 for one Android phone or tablet, for good, with every future update. No monthly or yearly bill.
 - **Try it first.** The free trial lasts 24 hours and lets you draw, edit, open and save.
+- **Made for fingers on Android.** Tap to draw, and use two fingers to pan and zoom.
 - **Fast on the keyboard.** Type `L` for a line, `O` to offset, `TR` to trim. Prefer the mouse? There are buttons and menus too.
 - **Works with other people's files.** Open a DWG or DXF that someone sent you, and save one they can open.
 - **Works without internet.** You need it only to download CADmo, start the trial and activate your key.
@@ -103,32 +106,36 @@ Want something to practise on? The **Home** screen has sample drawings, a floor 
 | ✏️ **Draw** | Lines, polylines, rectangles, circles, arcs, ellipses, polygons, splines and text. |
 | 🛠️ **Edit** | Move, copy, rotate, scale, mirror, stretch, offset, trim, extend, fillet, chamfer and array. |
 | 🎯 **Exact points** | Snap to endpoints, midpoints, centres and intersections. Ortho keeps lines straight, and you can type any length or angle. |
-| 📏 **Dimensions and notes** | Dimensions that follow the drawing when it changes, leaders, tables, and text in your computer's own fonts. |
+| 📏 **Dimensions and notes** | Dimensions that follow the drawing when it changes, leaders, tables, and text in your device's own fonts. |
 | 🗂️ **Layers** | Walls, doors and furniture on their own layers, each with its own colour and line. Hide, freeze or lock any of them. |
 | 🧱 **Hatches and blocks** | Fill walls and floors with a pattern or a colour. Make a door once as a block and use it everywhere. |
 | 📄 **Layouts** | Put the plan on a sheet, at the scale you choose. |
 | 📂 **DWG and DXF** | Open and save both. |
-| 🖨️ **Print and PDF** | Print, plot, or export to PDF. **In CADmo FULL.** |
+| 🖨️ **Print and PDF** | Print, plot, or export to PDF. On Android, save a PDF. **In CADmo FULL.** |
 
 ## Free trial and CADmo FULL
 
-| | Free trial | CADmo FULL |
-|---|:---:|:---:|
-| **Price** | Free | **₱999, paid once** |
-| **How long** | 24 hours | For good, on one computer |
-| Draw and edit | ✅ | ✅ |
-| Open and save DWG and DXF | ✅ | ✅ |
-| Print, plot and export to PDF | – | ✅ |
-| Export to other formats, import PDF | – | ✅ |
-| Data extraction, scripts and LISP | – | ✅ |
-| Updates | ✅ | ✅ For good |
+| | Free trial | FULL on a computer | FULL on Android |
+|---|:---:|:---:|:---:|
+| **Price** | Free | **₱999, paid once** | **₱499, paid once** |
+| **How long** | 24 hours | For good, on one computer | For good, on one phone or tablet |
+| Draw and edit | ✅ | ✅ | ✅ |
+| Open and save DWG and DXF | ✅ | ✅ | ✅ |
+| Print and plot on a printer | – | ✅ | – |
+| Export to PDF | – | ✅ | ✅ |
+| Export to other formats | – | ✅ | ✅ |
+| Import PDF, PDFs of many sheets at once | – | ✅ | – |
+| Data extraction, scripts and LISP | – | ✅ | – |
+| Updates | ✅ | ✅ For good | ✅ For good |
 
-**To start the trial:** open CADmo and click **Start the 24-hour FREE TRIAL**. The 24 hours begin at that click, so start when you are ready to draw.
+**The Android version leaves some tools to CADmo for PC:** constraints, PDF import, PDFs of many sheets at once, scripts and LISP, data extraction, data links and table export. They are marked **PC** in the app. A drawing made with them still opens on Android and keeps them.
+
+**To start the trial:** open CADmo and choose **Start the 24-hour FREE TRIAL**. The 24 hours begin right then, so start when you are ready to draw.
 
 **To get CADmo FULL:**
 
-1. In CADmo, click **How to avail**.
-2. Pay **₱999** with GCash. The details are inside the app.
+1. In CADmo, choose **How to avail**.
+2. Pay with GCash: **₱999** for a computer, **₱499** for an Android phone or tablet. The details are inside the app.
 3. Send a screenshot of the payment and your **Device ID** to [Student Web Solutions on Facebook](https://www.facebook.com/studentwebsolutions/).
 4. We check the payment, then send your **16-digit key** in the same chat.
 5. Type the key in CADmo. Done!
@@ -149,7 +156,15 @@ Want something to practise on? The **Home** screen has sample drawings, a floor 
 2. Drag **CADmo** to **Applications**, then open it.
 3. If the Mac stops it, go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. On older versions of macOS you can also right-click CADmo and choose **Open**. You do this only once.
 
-**Why the warning?** CADmo doesn't have a paid certificate from Microsoft or Apple yet, so they don't recognise its maker. To be sure your file is the real one, compare its SHA-256 with the one shown beside it on the release page.
+### On Android
+
+1. On your phone or tablet, download `cadmo-1.0.0.apk` from the [Android release page](https://github.com/PrinceSanguan/CADMO/releases/tag/v1.0.0-android).
+2. Open the file. If Android asks, allow installing apps from your browser or file manager.
+3. Tap **Install**, then open **CADmo**.
+
+Android may show a warning because the app doesn't come from the Play Store.
+
+**Why the warning on Windows and Mac?** CADmo doesn't have a paid certificate from Microsoft or Apple yet, so they don't recognise its maker. To be sure your file is the real one, compare its SHA-256 with the one shown beside it on the release page.
 
 ## Questions
 
@@ -160,21 +175,21 @@ They are safe. You can still open and save them. You need FULL to draw and edit 
 </details>
 
 <details>
-<summary><b>Can I use one key on two computers?</b></summary>
+<summary><b>Can I use one key on two devices?</b></summary>
 <br>
-No. Each key is made for one computer's Device ID.
+No. Each key is made for the Device ID of one computer, phone or tablet. A key for your computer doesn't work on your phone, so each one needs its own.
 </details>
 
 <details>
 <summary><b>I reinstalled CADmo. Do I pay again?</b></summary>
 <br>
-No, as long as it is the same computer. Keep your 16-digit key.
+No, as long as it is the same computer, phone or tablet. Keep your 16-digit key. On Android, a factory reset changes the Device ID, so message us before you reset.
 </details>
 
 <details>
 <summary><b>Does reinstalling restart the trial?</b></summary>
 <br>
-No, the trial stays with the computer. A new version may open another 24-hour trial.
+No, the trial stays with the device. A new version may open another 24-hour trial.
 </details>
 
 <details>
@@ -186,7 +201,7 @@ Most, but not all. This is version 1, and some complex parts of a drawing may no
 <details>
 <summary><b>I found a bug, or I want a new feature.</b></summary>
 <br>
-Message <a href="https://www.facebook.com/studentwebsolutions/">Student Web Solutions</a>. Send a screenshot, say if you use Windows or Mac, and tell us what you did just before it happened. Salamat!
+Message <a href="https://www.facebook.com/studentwebsolutions/">Student Web Solutions</a>. Send a screenshot, say if you use Windows, Mac or Android, and tell us what you did just before it happened. Salamat!
 </details>
 
 ## Credits
